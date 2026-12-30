@@ -1,3 +1,5 @@
 # Pinned to the release that matches the Home Assistant version this
 # integration is developed against (homeassistant==2026.10.4).
 pytest-homeassistant-custom-component==0.13.375
+# The version Home Assistant 2026.10.4 uses; newer ones no longer match its test package.
+habluetooth==7.1.2
