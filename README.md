@@ -11,12 +11,13 @@ imported automatically.
 
 ## Installation
 
-### HACS
-1. Go to HACS → Integrations
-2. Press the dotted menu in the top right corner
-3. Choose custom repositories
-4. Add `https://github.com/mhoogenbosch/ha-birthdays`, category `Integration`
-5. Install and restart Home Assistant
+### Marketplace
+1. Settings → Marketplace → **Add from link** (upper right). The Marketplace asks you to connect GitHub for this.
+2. Enter `https://github.com/mhoogenbosch/ha-birthdays` and select **Add**
+3. Install and restart Home Assistant
+
+The [Marketplace](https://www.home-assistant.io/integrations/marketplace/) is part of Home Assistant since 2026.11 and replaces HACS. On an
+older version: HACS → ⋮ → Custom repositories, with the same address as *Integration*.
 
 ### Manual
 Copy `custom_components/birthdays` into your `config/custom_components`
